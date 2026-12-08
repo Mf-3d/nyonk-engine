@@ -2,9 +2,7 @@ import js from "@eslint/js";
 import tseslint from "typescript-eslint";
 
 export default [
-  {
-    ignores: ["tests/**/*", "dist/**/*", "eslint.config.ts", "tools/**/*"],
-  },
+  { ignores: ["tests/**/*", "dist/**/*"] },
 
   js.configs.recommended,
 
