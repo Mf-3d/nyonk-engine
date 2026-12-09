@@ -17,11 +17,12 @@
   "scripts": {
     "build": "tsc -p ./tsconfig.json && tsc-alias -p tsconfig.json",
     "check": "tsc --noEmit -p tsconfig.json",
-    "check:ts6": "tsc6 --noEmit -p tsconfig.json",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
