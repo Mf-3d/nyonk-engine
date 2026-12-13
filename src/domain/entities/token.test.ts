@@ -2,7 +2,7 @@ import { describe, expectTypeOf, it } from "vitest";
 import type { PartOfSpeech, Token } from "./token.js";
 
 describe("Token", () => {
-  it("should have the expected structure", () => {
+  it("Has the expected structure", () => {
     expectTypeOf<Token>().toEqualTypeOf<{
       surface: string;
       partOfSpeech: PartOfSpeech;
@@ -14,13 +14,13 @@ describe("Token", () => {
         conjugatedType: string;
         conjugatedForm: string;
         baseForm: string;
-        reading: string;
-        pronunciation: string;
+        reading: string | undefined;
+        pronunciation: string | undefined;
       };
     }>();
   });
 
-  it("should accept valid parts of speech", () => {
+  it("Accepts valid parts of speech", () => {
     expectTypeOf<"名詞">().toExtend<PartOfSpeech>();
   });
 });
