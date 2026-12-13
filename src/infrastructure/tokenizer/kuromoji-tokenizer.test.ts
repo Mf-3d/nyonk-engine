@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { KuromojiTokenizer } from "./kuromoji-tokenizer";
 
 describe("KuromojiTokenizer", () => {
-  it("should tokenize Japanese text", async () => {
+  it("Tokenizes Japanese text", async () => {
     const tokenizer = await KuromojiTokenizer.create();
 
     const tokens = await tokenizer.tokenize("良い天気");
