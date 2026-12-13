@@ -6,5 +6,6 @@ export function toDictionaryEntry(token: Token): DictionaryEntry {
     surface: token.surface,
     partOfSpeech: token.partOfSpeech,
     details: token.details,
+    weight: 1,
   };
 }

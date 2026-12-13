@@ -25,6 +25,7 @@ describe("toDictionaryEntry", () => {
       surface: "良い",
       partOfSpeech: "形容詞",
       details: token.details,
+      weight: 1,
     });
   });
 });
