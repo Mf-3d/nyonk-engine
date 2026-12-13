@@ -24,7 +24,7 @@ export interface Token {
     conjugatedType: string;
     conjugatedForm: string;
     baseForm: string;
-    reading: string;
-    pronunciation: string;
+    reading: string | undefined;
+    pronunciation: string | undefined;
   };
 }
