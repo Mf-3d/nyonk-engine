@@ -4,9 +4,7 @@ import type { Tokenizer } from "@/application/interfaces/tokenizer.js";
 import type { Token, PartOfSpeech } from "@/domain/entities/token.js";
 
 export class KuromojiTokenizer implements Tokenizer {
-  private constructor(
-    private readonly tokenizer: kuromoji.Tokenizer<kuromoji.IpadicFeatures>,
-  ) {}
+  private constructor(private readonly tokenizer: kuromoji.Tokenizer<kuromoji.IpadicFeatures>) {}
 
   static async create(): Promise<KuromojiTokenizer> {
     const tokenizer = await new Promise<kuromoji.Tokenizer<kuromoji.IpadicFeatures>>(
@@ -19,7 +17,7 @@ export class KuromojiTokenizer implements Tokenizer {
 
           resolve(tokenizer);
         });
-      },
+      }
     );
 
     return new KuromojiTokenizer(tokenizer);
@@ -43,7 +41,7 @@ export class KuromojiTokenizer implements Tokenizer {
           reading: token.reading,
           pronunciation: token.pronunciation,
         },
-      })),
+      }))
     );
   }
 
