@@ -2,9 +2,9 @@ import { mkdtemp, rm, writeFile, readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { JsonDictionaryRepository } from "./json-dictionary-repository";
-import type { DictionaryEntry } from "../../domain/entities/dictionary-entry";
-import { isDictionaryFile } from "./formats/dictionary-file";
+import { JsonDictionaryRepository } from "./json-dictionary-repository.js";
+import type { DictionaryEntry } from "../../domain/entities/dictionary-entry.js";
+import { isDictionaryFile } from "./formats/dictionary-file.js";
 
 describe("JsonDictionaryRepository", () => {
   describe("create()", () => {
