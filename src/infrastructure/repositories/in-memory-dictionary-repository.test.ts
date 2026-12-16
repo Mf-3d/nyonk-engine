@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { InMemoryDictionaryRepository } from "./in-memory-dictionary-repository";
-import { DictionaryEntry } from "../../domain/entities/dictionary-entry";
-import { PartOfSpeech } from "../../domain/entities/token";
+import { InMemoryDictionaryRepository } from "./in-memory-dictionary-repository.js";
+import { DictionaryEntry } from "../../domain/entities/dictionary-entry.js";
+import { PartOfSpeech } from "../../domain/entities/token.js";
 
 describe("InMemoryDictionaryRepository", () => {
   it("Adds a new entry", async () => {
@@ -241,9 +241,9 @@ describe("InMemoryDictionaryRepository", () => {
 
     const entries = await repository.findAll();
 
-    entries[0].surface = "犬";
-    entries[0].details.baseForm = "犬";
-    entries[0].weight = 100;
+    entries[0]!.surface = "犬";
+    entries[0]!.details.baseForm = "犬";
+    entries[0]!.weight = 100;
 
     await expect(repository.find("猫", "名詞")).resolves.toMatchObject({
       surface: "猫",
