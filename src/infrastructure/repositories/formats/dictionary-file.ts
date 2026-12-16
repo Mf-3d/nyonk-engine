@@ -1,5 +1,6 @@
 import type { DictionaryEntry } from "@/domain/entities/dictionary-entry.js";
-import type { PartOfSpeech, Token } from "@/domain/entities/token.js";
+import type { Token } from "@/domain/entities/token.js";
+import { isPartOfSpeech } from "@/domain/services/is-part-of-speech.js";
 
 export interface DictionaryFile {
   format: "nyonk-engine-dictionary";
@@ -38,23 +39,6 @@ function isDictionaryEntry(value: unknown): value is DictionaryEntry {
     Number.isFinite(entry.weight) &&
     entry.weight >= 1
   );
-}
-
-function isPartOfSpeech(value: string): value is PartOfSpeech {
-  return [
-    "名詞",
-    "動詞",
-    "形容詞",
-    "形容動詞",
-    "助動詞",
-    "助詞",
-    "副詞",
-    "連体詞",
-    "接続詞",
-    "感動詞",
-    "記号",
-    "その他",
-  ].includes(value);
 }
 
 function isTokenDetails(value: unknown): value is Token["details"] {
