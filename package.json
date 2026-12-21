@@ -13,7 +13,7 @@
   "license": "MIT",
   "author": "mf7cli",
   "type": "module",
-  "main": "dist/main.js",
+  "main": "dist/index.js",
   "scripts": {
     "build": "tsc -p ./tsconfig.build.json && tsc-alias -p tsconfig.json",
     "check": "tsc --noEmit -p tsconfig.json",
