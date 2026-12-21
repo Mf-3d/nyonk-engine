@@ -10,7 +10,10 @@ export class LearnTextUseCase {
 
   async execute(text: string): Promise<void> {
     const tokens = await this.tokenizer.tokenize(text);
-    const entries = tokens.map(toDictionaryEntry);
+
+    const entries = tokens
+      .filter((token) => token.surface.trim().length > 0)
+      .map(toDictionaryEntry);
 
     await this.dictionaryRepository.addMany(entries);
   }
