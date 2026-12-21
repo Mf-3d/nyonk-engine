@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { KuromojiTokenizer } from "./kuromoji-tokenizer";
+import { KuromojiTokenizer } from "./kuromoji-tokenizer.js";
 
 describe("KuromojiTokenizer", () => {
   it("Tokenizes Japanese text", async () => {
