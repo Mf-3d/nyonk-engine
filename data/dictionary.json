@@ -1,0 +1,246 @@
+{
+  "format": "nyonk-engine-dictionary",
+  "version": 1,
+  "entries": [
+    {
+      "surface": "猫",
+      "partOfSpeech": "名詞",
+      "details": {
+        "pos1": "名詞",
+        "pos2": "一般",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "猫",
+        "reading": "ネコ",
+        "pronunciation": "ネコ"
+      },
+      "weight": 3
+    },
+    {
+      "surface": "が",
+      "partOfSpeech": "助詞",
+      "details": {
+        "pos1": "助詞",
+        "pos2": "格助詞",
+        "pos3": "一般",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "が",
+        "reading": "ガ",
+        "pronunciation": "ガ"
+      },
+      "weight": 4
+    },
+    {
+      "surface": "眠る",
+      "partOfSpeech": "動詞",
+      "details": {
+        "pos1": "動詞",
+        "pos2": "自立",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "五段・ラ行",
+        "conjugatedForm": "基本形",
+        "baseForm": "眠る",
+        "reading": "ネムル",
+        "pronunciation": "ネムル"
+      },
+      "weight": 1
+    },
+    {
+      "surface": "。",
+      "partOfSpeech": "記号",
+      "details": {
+        "pos1": "記号",
+        "pos2": "句点",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "。",
+        "reading": "。",
+        "pronunciation": "。"
+      },
+      "weight": 7
+    },
+    {
+      "surface": "犬",
+      "partOfSpeech": "名詞",
+      "details": {
+        "pos1": "名詞",
+        "pos2": "一般",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "犬",
+        "reading": "イヌ",
+        "pronunciation": "イヌ"
+      },
+      "weight": 2
+    },
+    {
+      "surface": "走る",
+      "partOfSpeech": "動詞",
+      "details": {
+        "pos1": "動詞",
+        "pos2": "自立",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "五段・ラ行",
+        "conjugatedForm": "基本形",
+        "baseForm": "走る",
+        "reading": "ハシル",
+        "pronunciation": "ハシル"
+      },
+      "weight": 1
+    },
+    {
+      "surface": "鳥",
+      "partOfSpeech": "名詞",
+      "details": {
+        "pos1": "名詞",
+        "pos2": "一般",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "鳥",
+        "reading": "トリ",
+        "pronunciation": "トリ"
+      },
+      "weight": 1
+    },
+    {
+      "surface": "歌う",
+      "partOfSpeech": "動詞",
+      "details": {
+        "pos1": "動詞",
+        "pos2": "自立",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "五段・ワ行促音便",
+        "conjugatedForm": "基本形",
+        "baseForm": "歌う",
+        "reading": "ウタウ",
+        "pronunciation": "ウタウ"
+      },
+      "weight": 1
+    },
+    {
+      "surface": "魚",
+      "partOfSpeech": "名詞",
+      "details": {
+        "pos1": "名詞",
+        "pos2": "一般",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "魚",
+        "reading": "サカナ",
+        "pronunciation": "サカナ"
+      },
+      "weight": 1
+    },
+    {
+      "surface": "泳ぐ",
+      "partOfSpeech": "動詞",
+      "details": {
+        "pos1": "動詞",
+        "pos2": "自立",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "五段・ガ行",
+        "conjugatedForm": "基本形",
+        "baseForm": "泳ぐ",
+        "reading": "オヨグ",
+        "pronunciation": "オヨグ"
+      },
+      "weight": 1
+    },
+    {
+      "surface": "は",
+      "partOfSpeech": "助詞",
+      "details": {
+        "pos1": "助詞",
+        "pos2": "係助詞",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "は",
+        "reading": "ハ",
+        "pronunciation": "ワ"
+      },
+      "weight": 3
+    },
+    {
+      "surface": "動物",
+      "partOfSpeech": "名詞",
+      "details": {
+        "pos1": "名詞",
+        "pos2": "一般",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "動物",
+        "reading": "ドウブツ",
+        "pronunciation": "ドーブツ"
+      },
+      "weight": 1
+    },
+    {
+      "surface": "だ",
+      "partOfSpeech": "助動詞",
+      "details": {
+        "pos1": "助動詞",
+        "pos2": "*",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "特殊・ダ",
+        "conjugatedForm": "基本形",
+        "baseForm": "だ",
+        "reading": "ダ",
+        "pronunciation": "ダ"
+      },
+      "weight": 2
+    },
+    {
+      "surface": "元気",
+      "partOfSpeech": "名詞",
+      "details": {
+        "pos1": "名詞",
+        "pos2": "形容動詞語幹",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "*",
+        "conjugatedForm": "*",
+        "baseForm": "元気",
+        "reading": "ゲンキ",
+        "pronunciation": "ゲンキ"
+      },
+      "weight": 1
+    },
+    {
+      "surface": "かわいい",
+      "partOfSpeech": "形容詞",
+      "details": {
+        "pos1": "形容詞",
+        "pos2": "自立",
+        "pos3": "*",
+        "pos4": "*",
+        "conjugatedType": "形容詞・イ段",
+        "conjugatedForm": "基本形",
+        "baseForm": "かわいい",
+        "reading": "カワイイ",
+        "pronunciation": "カワイイ"
+      },
+      "weight": 1
+    }
+  ]
+}

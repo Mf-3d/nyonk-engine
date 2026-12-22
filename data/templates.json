@@ -1,0 +1,9 @@
+{
+  "format": "nyonk-engine-templates",
+  "version": 1,
+  "templates": [
+    ["名詞", "助詞", "動詞"],
+    ["名詞", "助詞", "形容詞"],
+    ["名詞", "助詞", "名詞"]
+  ]
+}
